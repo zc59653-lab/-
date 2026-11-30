@@ -2,6 +2,10 @@
 
 給國小六年級的 3D 距離、速率與時間數學遊戲。操作 Blender 建模的小小郵差，答對路線題後自由走到學校、阿嬤家和公園送件；最後回到自己的家，計算全程平均速率。
 
+## 線上遊玩
+
+開啟 [小小快遞員 Web 版](https://zc59653-lab.github.io/-/)。首次載入需要下載約 37 MB 的 WebAssembly，請稍候片刻；後續可由瀏覽器快取載入。
+
 ## 開啟專案
 
 使用 Godot 4.7.2（Compatibility renderer）開啟本資料夾中的 `project.godot`。主要遊戲程式為 `main.gd`，3D 角色為 `assets/courier.glb`。
