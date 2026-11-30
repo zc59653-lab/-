@@ -1,0 +1,42 @@
+project_id: little-courier-distance-rate
+mode: continuous
+current_phase: sdlc-release
+requirements_version: 1.0
+gate_status: pending_user_acceptance
+dt_handoff: approved
+sdlc_release: prepared
+final_acceptance: pending
+confirmed:
+  - Target: sixth-grade elementary students
+  - Platform: browser playable Godot Web export
+  - Core loop: solve distance/rate/time challenge, then freely walk to deliver each parcel
+  - Destinations: school, relative's home, park; return to the player's home for final average speed
+  - Three varied distance/rate/time challenges and a final trip-average challenge
+  - Art direction: original child-friendly miniature diorama inspired by Tiny Hero Courier's high-level visual traits
+  - Engine: C:\\Godot (Godot 4.7.2 Mono)
+  - Modeling tool: C:\\Program Files\\Blender Foundation\\Blender 5.3
+  - Web export built with Godot 4.7.2 standard editor because Godot 4 Mono editor cannot export Web.
+assumptions:
+  - The "家裡" delivery is a relative's home (阿嬤家); the player's home is a separate start/end location.
+  - Existing workspace folder 小小夢魔 is the Godot project to transform.
+  - Learning profile defaults to the game-design skill's Balanced baseline unless revised after prototype review.
+open_questions:
+  - Full student playtest and learning-effectiveness evidence remain to be collected.
+artifacts:
+  brief: 設計規劃.md
+  specification: requirements.md
+  decisions: decision-log.md
+  traceability: traceability.md
+  change_log: change-log.md
+  local_preview: tools/serve_web.ps1
+  web_build: build/web/index.html
+  character_model: assets/courier.glb
+  font_license: assets/fonts/OFL.txt
+required_tests:
+  - Godot headless delivery-flow smoke check
+passed_tests:
+  - Godot 4.7.2 headless delivery-flow smoke check: passed (movement, hints, three deliveries, return home, average speed, completion reward)
+  - Browser Web preview: title, first quiz, wrong-answer hint, correct-answer route unlock
+known_limitations:
+  - Student playtesting and learning-effectiveness evidence have not yet been collected.
+  - The installed C:\\Godot editor is the Mono build; future Web exports require Godot 4.7.2 standard edition.
